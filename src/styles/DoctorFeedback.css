@@ -1,0 +1,70 @@
+/* Container */
+.doctor-feedback-container {
+  padding: 20px;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f0f8ff; /* light blue background */
+  min-height: 100vh;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Heading */
+.doctor-feedback-container h2 {
+  color: #0077b6; /* deep blue */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #00b4d8; /* bright blue underline */
+  padding-bottom: 5px;
+}
+
+/* Message */
+.doctor-feedback-container .message {
+  color: #0077b6;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Table */
+.doctor-feedback-container .appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.doctor-feedback-container .appointments-table th,
+.doctor-feedback-container .appointments-table td {
+  padding: 12px;
+  border: 1px solid #b3d4fc; /* light blue border */
+  text-align: left;
+}
+
+.doctor-feedback-container .appointments-table th {
+  background-color: #00b4d8; /* bright blue header */
+  color: #fff;
+  font-weight: bold;
+}
+
+.doctor-feedback-container .appointments-table tr:nth-child(even) {
+  background-color: #e0f7ff; /* very light blue */
+}
+
+.doctor-feedback-container .appointments-table tr:hover {
+  background-color: #ccefff; /* slightly darker hover */
+}
+
+/* Loading & empty state text */
+.doctor-feedback-container p {
+  color: #0077b6;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .doctor-feedback-container {
+    padding: 15px;
+  }
+
+  .doctor-feedback-container .appointments-table th,
+  .doctor-feedback-container .appointments-table td {
+    padding: 8px;
+  }
+}
